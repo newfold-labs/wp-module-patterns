@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5ecbb36a04e24a98b30f1b7da5eb2eac",
+    "content-hash": "7dd1874ac8ed9e19d76a2cca8624df51",
     "packages": [
         {
             "name": "doctrine/inflector",
@@ -1627,16 +1627,16 @@
         },
         {
             "name": "composer/semver",
-            "version": "3.6.0",
+            "version": "3.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/semver.git",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf"
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/semver/zipball/d92543b7ede9c4ec6b59853cefb061e39866d2cf",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf",
+                "url": "https://api.github.com/repos/composer/semver/zipball/b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643",
                 "shasum": ""
             },
             "require": {
@@ -1688,7 +1688,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/semver/issues",
-                "source": "https://github.com/composer/semver/tree/3.6.0"
+                "source": "https://github.com/composer/semver/tree/3.6.2"
             },
             "funding": [
                 {
@@ -1700,7 +1700,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-29T09:13:34+00:00"
+            "time": "2026-12-15T21:34:37+00:00"
         },
         {
             "name": "dealerdirect/phpcodesniffer-composer-installer",
@@ -2767,16 +2767,16 @@
         },
         {
             "name": "mck89/peast",
-            "version": "v1.18.3",
+            "version": "v1.18.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mck89/peast.git",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878"
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mck89/peast/zipball/53b82702c25d709b4d51d10709412e090f6eb878",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878",
+                "url": "https://api.github.com/repos/mck89/peast/zipball/2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
                 "shasum": ""
             },
             "require": {
@@ -2790,7 +2790,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.18.3-dev"
+                    "dev-master": "1.18.4-dev"
                 }
             },
             "autoload": {
@@ -2811,9 +2811,9 @@
             "description": "Peast is PHP library that generates AST for JavaScript code",
             "support": {
                 "issues": "https://github.com/mck89/peast/issues",
-                "source": "https://github.com/mck89/peast/tree/v1.18.3"
+                "source": "https://github.com/mck89/peast/tree/v1.18.4"
             },
-            "time": "2026-11-25T12:29:06+00:00"
+            "time": "2026-12-18T07:27:59+00:00"
         },
         {
             "name": "mustache/mustache",
@@ -7112,16 +7112,16 @@
         },
         {
             "name": "wp-cli/i18n-command",
-            "version": "v3.1.0",
+            "version": "v3.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/i18n-command.git",
-                "reference": "3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d"
+                "reference": "ad49736f508a7a8aeb6c4540d037af0b0f904d03"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/i18n-command/zipball/3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d",
-                "reference": "3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d",
+                "url": "https://api.github.com/repos/wp-cli/i18n-command/zipball/ad49736f508a7a8aeb6c4540d037af0b0f904d03",
+                "reference": "ad49736f508a7a8aeb6c4540d037af0b0f904d03",
                 "shasum": ""
             },
             "require": {
@@ -7177,9 +7177,9 @@
             "homepage": "https://github.com/wp-cli/i18n-command",
             "support": {
                 "issues": "https://github.com/wp-cli/i18n-command/issues",
-                "source": "https://github.com/wp-cli/i18n-command/tree/v3.1.0"
+                "source": "https://github.com/wp-cli/i18n-command/tree/v3.1.1"
             },
-            "time": "2026-11-26T14:40:46+00:00"
+            "time": "2026-12-16T12:08:31+00:00"
         },
         {
             "name": "wp-cli/mustangostang-spyc",
@@ -7234,16 +7234,16 @@
         },
         {
             "name": "wp-cli/php-cli-tools",
-            "version": "v0.13.3",
+            "version": "v0.13.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/php-cli-tools.git",
-                "reference": "5fb35fc827168f88bc328cbb103ef0a9c7e9e277"
+                "reference": "813ab79522b5def68999e9feb8f42bf7b0e2f218"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/5fb35fc827168f88bc328cbb103ef0a9c7e9e277",
-                "reference": "5fb35fc827168f88bc328cbb103ef0a9c7e9e277",
+                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/813ab79522b5def68999e9feb8f42bf7b0e2f218",
+                "reference": "813ab79522b5def68999e9feb8f42bf7b0e2f218",
                 "shasum": ""
             },
             "require": {
@@ -7290,9 +7290,9 @@
             ],
             "support": {
                 "issues": "https://github.com/wp-cli/php-cli-tools/issues",
-                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.3"
+                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.4"
             },
-            "time": "2026-11-23T15:44:53+00:00"
+            "time": "2026-12-14T17:13:52+00:00"
         },
         {
             "name": "wp-cli/wp-cli",
